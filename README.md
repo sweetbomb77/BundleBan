@@ -63,6 +63,5 @@ whatever Paper build your server actually runs (it's currently pinned to
 
 ## License
 
-MIT — see `LICENSE`. Edit the copyright line with your own name before
-publishing.
+MIT — see `LICENSE`. 
 
